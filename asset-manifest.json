@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/16Anna/EXPERIMENT_3.2/static/css/main.c3e7c6bf.css",
+    "main.js": "/16Anna/EXPERIMENT_3.2/static/js/main.38385fcd.js",
+    "static/js/453.9f00fc46.chunk.js": "/16Anna/EXPERIMENT_3.2/static/js/453.9f00fc46.chunk.js",
+    "index.html": "/16Anna/EXPERIMENT_3.2/index.html",
+    "main.c3e7c6bf.css.map": "/16Anna/EXPERIMENT_3.2/static/css/main.c3e7c6bf.css.map",
+    "main.38385fcd.js.map": "/16Anna/EXPERIMENT_3.2/static/js/main.38385fcd.js.map",
+    "453.9f00fc46.chunk.js.map": "/16Anna/EXPERIMENT_3.2/static/js/453.9f00fc46.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.c3e7c6bf.css",
+    "static/js/main.38385fcd.js"
+  ]
+}
